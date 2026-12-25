@@ -1,29 +1,23 @@
 # stagia-legal
-Legal Stagia documents and privacy policies for GigFlow Live.
 
+Legal information for the Stagia apps: **GigFlow Live** (`com.stagia.gigflow.live`) and **InBeat** (`com.stagia.inbeat`).
 
-# Privacy Policy - GigFlow Live
+## Privacy policy
 
-**Effective Date: April 28, 2026**
+The official and up-to-date privacy policy is published on the Stagia website, in several languages:
 
-This privacy policy is intended to inform users of the **GigFlow Live** mobile application, developed by **Stagia**, about how their data is processed.
+- English: https://stagia.app/en/confidentialite.html
+- Français : https://stagia.app/confidentialite.html
 
-## 1. Data Collection and Use
-GigFlow Live does not collect, store, or transmit any personal data that could identify the user. All data created by the user (setlists, stage notes, configurations) is stored locally on the user's device.
+## In short (Android apps)
 
-## 2. Device Permissions
-To provide its services, the application may request the following access:
-* **Storage / Media:** Necessary to import and display your sheet music (PDFs, images) and your audio files.
-* **Microphone:** Used only if a tempo detection or tuning feature is activated by the user. No audio data is recorded or transmitted externally.
+- **No data collected.** The apps do not collect, transmit or share any personal or usage data. No analytics, no ads, no third-party measurement SDKs.
+- **Your music data stays on your device.** Songs, setlists and settings are stored locally. The apps work 100% offline.
+- **No account.** No sign-up, no login, no email address required.
+- **No sensitive permissions.** No access to your location, contacts, microphone, camera, or files beyond the imports and exports you trigger yourself.
+- **Uninstalling an app deletes all of its local data.**
 
-## 3. Third-Party Services
-The application does not use third-party advertising or analytics SDKs that collect data without your knowledge.
-
-## 4. Data Security
-Since the data remains on your phone, the security of your information depends on the security of your device.
-
-## 5. Changes
-We reserve the right to update this policy. In the event of a major change, a notification will be displayed within the application.
+If this summary and the website policy ever differ, the website policy prevails.
 
 ---
-**Developer:** Stagia | **Application:** GigFlow Live
+**Developer:** Stagia · https://stagia.app · Last updated: December 2026
